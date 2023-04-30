@@ -1,3 +1,9 @@
+
+[HERO Sorted animations 2.zip](https://github.com/dubiouspotions/LD53-CarryOn/files/11361702/HERO.Sorted.animations.2.zip)
+
+
+
+OLD:
 [HERO-ANIMFRAMES001.zip](https://github.com/dubiouspotions/LD53-CarryOn/files/11361208/HERO-ANIMFRAMES001.zip)
 
 [HERO Sorted Frames.zip](https://github.com/dubiouspotions/LD53-CarryOn/files/11361401/HERO.Sorted.Frames.zip)
