@@ -16,4 +16,4 @@
 
 (Separated animation frames in ZIP)
 
-Fly and Houndrone ZIP files updated with mirrored versions!!
+Fly and Houndrone ZIP files updated with mirrored versions!! FlyDrone no hover animation in new versions!!
