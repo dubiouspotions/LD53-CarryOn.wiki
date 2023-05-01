@@ -18,5 +18,7 @@
 
 ### Kaboom!
 ![AmazingPRIME-Explosion](https://user-images.githubusercontent.com/102366108/235473765-f0fd8347-8101-47ff-8c85-037616ec12cb.gif)
-[Kaboom.zip](https://github.com/dubiouspotions/LD53-CarryOn/files/11366084/Kaboom.zip)
+(Flash on 3rd anim-frame)
+[Kaboom.zip](https://github.com/dubiouspotions/LD53-CarryOn/files/11366091/Kaboom.zip)
+
 
