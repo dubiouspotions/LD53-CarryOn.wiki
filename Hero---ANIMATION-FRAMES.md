@@ -1,6 +1,12 @@
+All frames in single pngs (ZIP)
+
 
 [HERO Sorted animations 2.zip](https://github.com/dubiouspotions/LD53-CarryOn/files/11361702/HERO.Sorted.animations.2.zip)
 
+
+
+![SAMUSREVEAL](https://user-images.githubusercontent.com/102366108/235444827-ad371b5c-9ad0-48dc-8f82-08cc04100c48.gif)
+[WinReveal.zip](https://github.com/dubiouspotions/LD53-CarryOn/files/11365084/WinReveal.zip)
 
 
 OLD:
