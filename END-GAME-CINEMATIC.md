@@ -4,7 +4,7 @@
 
 
 
-#Animations:
+# Animations:
 
 ## HERO
 ![SAMUSREVEAL](https://user-images.githubusercontent.com/102366108/235444827-ad371b5c-9ad0-48dc-8f82-08cc04100c48.gif)
